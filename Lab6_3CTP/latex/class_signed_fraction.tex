@@ -1,0 +1,222 @@
+\doxysection{Signed\+Fraction Class Reference}
+\hypertarget{class_signed_fraction}{}\label{class_signed_fraction}\index{SignedFraction@{SignedFraction}}
+
+
+Класс дроби со знаком.  
+
+
+
+
+Inheritance diagram for Signed\+Fraction:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=161pt]{class_signed_fraction__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Signed\+Fraction:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=161pt]{class_signed_fraction__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_signed_fraction_ab18967f980043f0fa066c9f04418b351}\label{class_signed_fraction_ab18967f980043f0fa066c9f04418b351} 
+{\bfseries Signed\+Fraction} ()
+\begin{DoxyCompactList}\small\item\em Конструктор по умолчанию. Инициализирует дробь как 0/\+1 со знаком 0. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_signed_fraction}{Signed\+Fraction}}(int n, int d, int z) void \doxymbox{\hyperlink{class_signed_fraction_ab5a2aec874d275150622242971b6d9f3}{Init}} (int n, int d, int z)
+\begin{DoxyCompactList}\small\item\em Конструктор с параметрами. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{class_signed_fraction_a732232243a19e1a6ffb140ff95bd280e}{Get\+Znak}} ()
+\begin{DoxyCompactList}\small\item\em Получение текущего знака. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_signed_fraction_ac7d177687db2d76b44163f816cd463b2}{Set\+Znak}} (int z)
+\begin{DoxyCompactList}\small\item\em Установка знака дроби. \end{DoxyCompactList}\item 
+override void \doxymbox{\hyperlink{class_signed_fraction_a6b22c1e1843078126c0225033ad1a51c}{Display}} ()
+\begin{DoxyCompactList}\small\item\em Переопределённый метод отображения дроби. \end{DoxyCompactList}\item 
+override double \doxymbox{\hyperlink{class_signed_fraction_aa4ba536cbff635a36ff4b05235c771fc}{Fraction\+Part}} ()
+\begin{DoxyCompactList}\small\item\em Переопределённое вычисление дробной части. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_signed_fraction_a3466f822a8b3f721c1cdef2aa10bf537}{Assign}} (\doxymbox{\hyperlink{class_fraction}{Fraction}} base\+Frac)
+\begin{DoxyCompactList}\small\item\em Присваивание обычной дроби знаковой. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{class_fraction}{Fraction}}}
+\begin{DoxyCompactItemize}
+\item 
+{\bfseries Fraction} ()
+\begin{DoxyCompactList}\small\item\em Конструктор по умолчанию. Инициализирует дробь значением 0/\+1. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_fraction_a53c66d81e714516c30d0688a2e47aeb4}{Fraction}} (int n, int d)
+\begin{DoxyCompactList}\small\item\em Конструктор с параметрами. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_fraction_a804640d58c3b7923a4c238497648c1d4}{Init}} (int n, int d)
+\begin{DoxyCompactList}\small\item\em Инициализация дроби новыми значениями. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_fraction_a9655397668e1c661c6bea492b8519abd}{Read}} ()
+\begin{DoxyCompactList}\small\item\em Чтение дроби с консоли. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_fraction}{Fraction}} \doxymbox{\hyperlink{class_fraction_abc1006538b0079c7c48dca3ce79a32dd}{Add}} (\doxymbox{\hyperlink{class_fraction}{Fraction}} a, \doxymbox{\hyperlink{class_fraction}{Fraction}} b)
+\begin{DoxyCompactList}\small\item\em Сложение двух дробей. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{class_fraction_a1b5736438aceecf548955aeacf02494f}{Get\+Num}} ()
+\begin{DoxyCompactList}\small\item\em Получение числителя дроби. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{class_fraction_a298c547a0f2122b82595b3d4cd9fb139}{Get\+Den}} ()
+\begin{DoxyCompactList}\small\item\em Получение знаменателя дроби. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Attributes inherited from \doxymbox{\hyperlink{class_fraction}{Fraction}}}
+\begin{DoxyCompactItemize}
+\item 
+int {\bfseries num}
+\begin{DoxyCompactList}\small\item\em Числитель дроби \end{DoxyCompactList}\item 
+int {\bfseries den}
+\begin{DoxyCompactList}\small\item\em Знаменатель дроби (не может быть 0). \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Класс дроби со знаком. 
+
+Наследуется от \doxylink{class_fraction}{Fraction} и добавляет возможность явного указания знака дроби независимо от знаков числителя и знаменателя.
+
+\begin{DoxyRemark}{Remarks}
+Знак (znak) может принимать значения:\+
+\begin{DoxyItemize}
+\item -\/1:\+ отрицательная дробь
+\item 0:\+ нулевая дробь
+\item 1:\+ положительная дробь
+\end{DoxyItemize}
+\end{DoxyRemark}
+\begin{DoxySeeAlso}{See also}
+\doxylink{class_fraction}{Fraction} 
+\end{DoxySeeAlso}
+
+
+\label{class_signed_fraction_doc-func-members}
+\Hypertarget{class_signed_fraction_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_signed_fraction_a3466f822a8b3f721c1cdef2aa10bf537}\index{SignedFraction@{SignedFraction}!Assign@{Assign}}
+\index{Assign@{Assign}!SignedFraction@{SignedFraction}}
+\doxysubsubsection{\texorpdfstring{Assign()}{Assign()}}
+{\footnotesize\ttfamily \label{class_signed_fraction_a3466f822a8b3f721c1cdef2aa10bf537} 
+void Signed\+Fraction.\+Assign (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_fraction}{Fraction}}}]{base\+Frac}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Присваивание обычной дроби знаковой. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em base\+Frac} & Исходная дробь типа \doxylink{class_fraction}{Fraction}\\
+\hline
+\end{DoxyParams}
+\begin{DoxyRemark}{Remarks}
+Копирует числитель и знаменатель из base\+Frac. Автоматически определяет знак:\+
+\begin{DoxyItemize}
+\item 0 если числитель = 0
+\item -\/1 если \texorpdfstring{$\vert$}{|}num\texorpdfstring{$\vert$}{|} \texorpdfstring{$<$}{<} \texorpdfstring{$\vert$}{|}den\texorpdfstring{$\vert$}{|} (правильная дробь)
+\item 1 если \texorpdfstring{$\vert$}{|}num\texorpdfstring{$\vert$}{|} \texorpdfstring{$>$}{>}= \texorpdfstring{$\vert$}{|}den\texorpdfstring{$\vert$}{|} (неправильная дробь) 
+\end{DoxyItemize}
+\end{DoxyRemark}
+\Hypertarget{class_signed_fraction_a6b22c1e1843078126c0225033ad1a51c}\index{SignedFraction@{SignedFraction}!Display@{Display}}
+\index{Display@{Display}!SignedFraction@{SignedFraction}}
+\doxysubsubsection{\texorpdfstring{Display()}{Display()}}
+{\footnotesize\ttfamily \label{class_signed_fraction_a6b22c1e1843078126c0225033ad1a51c} 
+override void Signed\+Fraction.\+Display (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Переопределённый метод отображения дроби. 
+
+\begin{DoxyRemark}{Remarks}
+Выводит знак перед дробью:\+
+\begin{DoxyItemize}
+\item "{}-\/"{} для отрицательных (znak = -\/1)
+\item "{}0"{} для нулевых (znak = 0)
+\item ничего для положительных (znak = 1) 
+\end{DoxyItemize}
+\end{DoxyRemark}
+
+
+Reimplemented from \doxymbox{\hyperlink{class_fraction_ae272c19287b94df608f5da447594fcd1}{Fraction}}.
+
+\Hypertarget{class_signed_fraction_aa4ba536cbff635a36ff4b05235c771fc}\index{SignedFraction@{SignedFraction}!FractionPart@{FractionPart}}
+\index{FractionPart@{FractionPart}!SignedFraction@{SignedFraction}}
+\doxysubsubsection{\texorpdfstring{FractionPart()}{FractionPart()}}
+{\footnotesize\ttfamily \label{class_signed_fraction_aa4ba536cbff635a36ff4b05235c771fc} 
+override double Signed\+Fraction.\+Fraction\+Part (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Переопределённое вычисление дробной части. 
+
+\begin{DoxyReturn}{Returns}
+Дробная часть с учётом знака
+\end{DoxyReturn}
+\begin{DoxyRemark}{Remarks}
+В отличие от базового класса, учитывает поле znak для определения знака дробной части. 
+\end{DoxyRemark}
+
+
+Reimplemented from \doxymbox{\hyperlink{class_fraction_aed4c9c3d888ecd4e7109175551fbc218}{Fraction}}.
+
+\Hypertarget{class_signed_fraction_a732232243a19e1a6ffb140ff95bd280e}\index{SignedFraction@{SignedFraction}!GetZnak@{GetZnak}}
+\index{GetZnak@{GetZnak}!SignedFraction@{SignedFraction}}
+\doxysubsubsection{\texorpdfstring{GetZnak()}{GetZnak()}}
+{\footnotesize\ttfamily \label{class_signed_fraction_a732232243a19e1a6ffb140ff95bd280e} 
+int Signed\+Fraction.\+Get\+Znak (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Получение текущего знака. 
+
+\begin{DoxyReturn}{Returns}
+Значение знака (-\/1, 0 или 1) 
+\end{DoxyReturn}
+\Hypertarget{class_signed_fraction_ab5a2aec874d275150622242971b6d9f3}\index{SignedFraction@{SignedFraction}!Init@{Init}}
+\index{Init@{Init}!SignedFraction@{SignedFraction}}
+\doxysubsubsection{\texorpdfstring{Init()}{Init()}}
+{\footnotesize\ttfamily \label{class_signed_fraction_ab5a2aec874d275150622242971b6d9f3} 
+\doxymbox{\hyperlink{class_signed_fraction}{Signed\+Fraction}}(int n, int d, int z) void Signed\+Fraction.\+Init (\begin{DoxyParamCaption}\item[{int}]{n}{, }\item[{int}]{d}{, }\item[{int}]{z}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Конструктор с параметрами. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & Числитель \\
+\hline
+{\em d} & Знаменатель \\
+\hline
+{\em z} & Знак (-\/1, 0 или 1)\\
+\hline
+\end{DoxyParams}
+Инициализация дроби со знаком. 
+\begin{DoxyParams}{Parameters}
+{\em n} & Числитель \\
+\hline
+{\em d} & Знаменатель \\
+\hline
+{\em z} & Знак (-\/1, 0 или 1) \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_signed_fraction_ac7d177687db2d76b44163f816cd463b2}\index{SignedFraction@{SignedFraction}!SetZnak@{SetZnak}}
+\index{SetZnak@{SetZnak}!SignedFraction@{SignedFraction}}
+\doxysubsubsection{\texorpdfstring{SetZnak()}{SetZnak()}}
+{\footnotesize\ttfamily \label{class_signed_fraction_ac7d177687db2d76b44163f816cd463b2} 
+void Signed\+Fraction.\+Set\+Znak (\begin{DoxyParamCaption}\item[{int}]{z}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Установка знака дроби. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em z} & Новый знак (-\/1, 0 или 1)\\
+\hline
+\end{DoxyParams}
+\begin{DoxyRemark}{Remarks}
+Если передано недопустимое значение (не -\/1, 0 или 1), выводится сообщение об ошибке и знак устанавливается в 0. 
+\end{DoxyRemark}
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Program.\+cs\end{DoxyCompactItemize}

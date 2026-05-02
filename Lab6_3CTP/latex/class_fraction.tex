@@ -1,0 +1,223 @@
+\doxysection{Fraction Class Reference}
+\hypertarget{class_fraction}{}\label{class_fraction}\index{Fraction@{Fraction}}
+
+
+Базовый класс для работы с обыкновенными дробями.  
+
+
+
+
+Inheritance diagram for Fraction:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=161pt]{class_fraction__inherit__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_fraction_ab0b32586509013c9c7420d343dbae634}\label{class_fraction_ab0b32586509013c9c7420d343dbae634} 
+{\bfseries Fraction} ()
+\begin{DoxyCompactList}\small\item\em Конструктор по умолчанию. Инициализирует дробь значением 0/\+1. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_fraction_a53c66d81e714516c30d0688a2e47aeb4}{Fraction}} (int n, int d)
+\begin{DoxyCompactList}\small\item\em Конструктор с параметрами. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_fraction_a804640d58c3b7923a4c238497648c1d4}{Init}} (int n, int d)
+\begin{DoxyCompactList}\small\item\em Инициализация дроби новыми значениями. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_fraction_a9655397668e1c661c6bea492b8519abd}{Read}} ()
+\begin{DoxyCompactList}\small\item\em Чтение дроби с консоли. \end{DoxyCompactList}\item 
+virtual void \doxymbox{\hyperlink{class_fraction_ae272c19287b94df608f5da447594fcd1}{Display}} ()
+\begin{DoxyCompactList}\small\item\em Виртуальный метод отображения дроби на консоли. \end{DoxyCompactList}\item 
+virtual double \doxymbox{\hyperlink{class_fraction_aed4c9c3d888ecd4e7109175551fbc218}{Fraction\+Part}} ()
+\begin{DoxyCompactList}\small\item\em Вычисление дробной части числа. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_fraction}{Fraction}} \doxymbox{\hyperlink{class_fraction_abc1006538b0079c7c48dca3ce79a32dd}{Add}} (\doxymbox{\hyperlink{class_fraction}{Fraction}} a, \doxymbox{\hyperlink{class_fraction}{Fraction}} b)
+\begin{DoxyCompactList}\small\item\em Сложение двух дробей. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{class_fraction_a1b5736438aceecf548955aeacf02494f}{Get\+Num}} ()
+\begin{DoxyCompactList}\small\item\em Получение числителя дроби. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{class_fraction_a298c547a0f2122b82595b3d4cd9fb139}{Get\+Den}} ()
+\begin{DoxyCompactList}\small\item\em Получение знаменателя дроби. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_fraction_ae01d009cd02f05db1d2bbbe5ebbed791}\label{class_fraction_ae01d009cd02f05db1d2bbbe5ebbed791} 
+int {\bfseries num}
+\begin{DoxyCompactList}\small\item\em Числитель дроби \end{DoxyCompactList}\item 
+\Hypertarget{class_fraction_aa510a487710f6defe386c231fc1272a9}\label{class_fraction_aa510a487710f6defe386c231fc1272a9} 
+int {\bfseries den}
+\begin{DoxyCompactList}\small\item\em Знаменатель дроби (не может быть 0). \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Базовый класс для работы с обыкновенными дробями. 
+
+Класс \doxylink{class_fraction}{Fraction} представляет математическую дробь с целочисленным числителем и знаменателем. Предоставляет базовые операции для работы с дробями.
+
+
+
+\begin{DoxyRemark}{Remarks}
+Класс поддерживает основные операции:\+ инициализацию, ввод/\+вывод, вычисление дробной части и сложение дробей. При создании дроби автоматически проверяется знаменатель на равенство нулю.
+\end{DoxyRemark}
+\begin{DoxyParagraph}{Пример использования:\+}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{class_fraction_ab0b32586509013c9c7420d343dbae634}{Fraction}}\ f\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_fraction_ab0b32586509013c9c7420d343dbae634}{Fraction}}(3,\ 4);}
+\DoxyCodeLine{f.\doxymbox{\hyperlink{class_fraction_ae272c19287b94df608f5da447594fcd1}{Display}}();\ \textcolor{comment}{//\ Выведет:\ 3/4}}
+
+\end{DoxyCode}
+ 
+\end{DoxyParagraph}
+
+
+\label{class_fraction_doc-constructors}
+\Hypertarget{class_fraction_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_fraction_a53c66d81e714516c30d0688a2e47aeb4}\index{Fraction@{Fraction}!Fraction@{Fraction}}
+\index{Fraction@{Fraction}!Fraction@{Fraction}}
+\doxysubsubsection{\texorpdfstring{Fraction()}{Fraction()}}
+{\footnotesize\ttfamily \label{class_fraction_a53c66d81e714516c30d0688a2e47aeb4} 
+Fraction.\+Fraction (\begin{DoxyParamCaption}\item[{int}]{n}{, }\item[{int}]{d}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Конструктор с параметрами. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & Числитель дроби \\
+\hline
+{\em d} & Знаменатель дроби \\
+\hline
+\end{DoxyParams}
+
+
+\label{class_fraction_doc-func-members}
+\Hypertarget{class_fraction_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_fraction_abc1006538b0079c7c48dca3ce79a32dd}\index{Fraction@{Fraction}!Add@{Add}}
+\index{Add@{Add}!Fraction@{Fraction}}
+\doxysubsubsection{\texorpdfstring{Add()}{Add()}}
+{\footnotesize\ttfamily \label{class_fraction_abc1006538b0079c7c48dca3ce79a32dd} 
+\doxymbox{\hyperlink{class_fraction}{Fraction}} Fraction.\+Add (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_fraction}{Fraction}}}]{a}{, }\item[{\doxymbox{\hyperlink{class_fraction}{Fraction}}}]{b}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Сложение двух дробей. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em a} & Первая дробь \\
+\hline
+{\em b} & Вторая дробь \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Новая дробь, равная сумме a + b
+\end{DoxyReturn}
+\begin{DoxyRemark}{Remarks}
+Сложение выполняется по правилу:\+    \[  \frac{a_{num}}{a_{den}} + \frac{b_{num}}{b_{den}} = 
+  \frac{a_{num} \cdot b_{den} + b_{num} \cdot a_{den}}{a_{den} \cdot b_{den}}
+\] 
+\end{DoxyRemark}
+\Hypertarget{class_fraction_ae272c19287b94df608f5da447594fcd1}\index{Fraction@{Fraction}!Display@{Display}}
+\index{Display@{Display}!Fraction@{Fraction}}
+\doxysubsubsection{\texorpdfstring{Display()}{Display()}}
+{\footnotesize\ttfamily \label{class_fraction_ae272c19287b94df608f5da447594fcd1} 
+virtual void Fraction.\+Display (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Виртуальный метод отображения дроби на консоли. 
+
+\begin{DoxyRemark}{Remarks}
+Метод помечен как virtual для возможности переопределения в производных классах (например, \doxylink{class_signed_fraction}{Signed\+Fraction}). Формат вывода:\+ "{}числитель/\+знаменатель"{} 
+\end{DoxyRemark}
+
+
+Reimplemented in \doxymbox{\hyperlink{class_signed_fraction_a6b22c1e1843078126c0225033ad1a51c}{Signed\+Fraction}}.
+
+\Hypertarget{class_fraction_aed4c9c3d888ecd4e7109175551fbc218}\index{Fraction@{Fraction}!FractionPart@{FractionPart}}
+\index{FractionPart@{FractionPart}!Fraction@{Fraction}}
+\doxysubsubsection{\texorpdfstring{FractionPart()}{FractionPart()}}
+{\footnotesize\ttfamily \label{class_fraction_aed4c9c3d888ecd4e7109175551fbc218} 
+virtual double Fraction.\+Fraction\+Part (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Вычисление дробной части числа. 
+
+\begin{DoxyReturn}{Returns}
+Дробная часть значения дроби как double
+\end{DoxyReturn}
+\begin{DoxyRemark}{Remarks}
+Дробная часть вычисляется по формуле:\+   \[  frac(x) = x - \lfloor |x| \rfloor \cdot \text{sign}(x)
+\] где x = num/\+den -\/ значение дроби.
+\end{DoxyRemark}
+Для отрицательных дробей дробная часть также отрицательна. 
+
+Reimplemented in \doxymbox{\hyperlink{class_signed_fraction_aa4ba536cbff635a36ff4b05235c771fc}{Signed\+Fraction}}.
+
+\Hypertarget{class_fraction_a298c547a0f2122b82595b3d4cd9fb139}\index{Fraction@{Fraction}!GetDen@{GetDen}}
+\index{GetDen@{GetDen}!Fraction@{Fraction}}
+\doxysubsubsection{\texorpdfstring{GetDen()}{GetDen()}}
+{\footnotesize\ttfamily \label{class_fraction_a298c547a0f2122b82595b3d4cd9fb139} 
+int Fraction.\+Get\+Den (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Получение знаменателя дроби. 
+
+\begin{DoxyReturn}{Returns}
+Значение знаменателя (int) 
+\end{DoxyReturn}
+\Hypertarget{class_fraction_a1b5736438aceecf548955aeacf02494f}\index{Fraction@{Fraction}!GetNum@{GetNum}}
+\index{GetNum@{GetNum}!Fraction@{Fraction}}
+\doxysubsubsection{\texorpdfstring{GetNum()}{GetNum()}}
+{\footnotesize\ttfamily \label{class_fraction_a1b5736438aceecf548955aeacf02494f} 
+int Fraction.\+Get\+Num (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Получение числителя дроби. 
+
+\begin{DoxyReturn}{Returns}
+Значение числителя (int) 
+\end{DoxyReturn}
+\Hypertarget{class_fraction_a804640d58c3b7923a4c238497648c1d4}\index{Fraction@{Fraction}!Init@{Init}}
+\index{Init@{Init}!Fraction@{Fraction}}
+\doxysubsubsection{\texorpdfstring{Init()}{Init()}}
+{\footnotesize\ttfamily \label{class_fraction_a804640d58c3b7923a4c238497648c1d4} 
+void Fraction.\+Init (\begin{DoxyParamCaption}\item[{int}]{n}{, }\item[{int}]{d}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Инициализация дроби новыми значениями. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & Новый числитель \\
+\hline
+{\em d} & Новый знаменатель\\
+\hline
+\end{DoxyParams}
+\begin{DoxyRemark}{Remarks}
+Если знаменатель равен 0, выводится предупреждение и знаменатель автоматически заменяется на 1 для избежания деления на ноль. 
+\end{DoxyRemark}
+\Hypertarget{class_fraction_a9655397668e1c661c6bea492b8519abd}\index{Fraction@{Fraction}!Read@{Read}}
+\index{Read@{Read}!Fraction@{Fraction}}
+\doxysubsubsection{\texorpdfstring{Read()}{Read()}}
+{\footnotesize\ttfamily \label{class_fraction_a9655397668e1c661c6bea492b8519abd} 
+void Fraction.\+Read (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Чтение дроби с консоли. 
+
+\begin{DoxyRemark}{Remarks}
+Ожидается ввод двух целых чисел через пробел:\+ сначала числитель, затем знаменатель. Если введено только одно число, знаменатель по умолчанию = 1. 
+\end{DoxyRemark}
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Program.\+cs\end{DoxyCompactItemize}

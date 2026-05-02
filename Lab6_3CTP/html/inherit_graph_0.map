@@ -1,0 +1,5 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$class_element.html" title="Базовый класс элемента изделия." alt="" coords="5,5,75,32"/>
+<area shape="rect" id="Node000001" href="$class_precious_element.html" title="Элемент с драгоценными примесями." alt="" coords="123,5,243,32"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="90,16,125,18,120,19,91,21"/>
+</map>

@@ -1,0 +1,201 @@
+\doxysection{Precious\+Element Class Reference}
+\hypertarget{class_precious_element}{}\label{class_precious_element}\index{PreciousElement@{PreciousElement}}
+
+
+Элемент с драгоценными примесями.  
+
+
+
+
+Inheritance diagram for Precious\+Element:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=170pt]{class_precious_element__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Precious\+Element:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=170pt]{class_precious_element__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_precious_element_a26cad577af874e4a35a674d420c79cc6}\label{class_precious_element_a26cad577af874e4a35a674d420c79cc6} 
+{\bfseries Precious\+Element} ()
+\begin{DoxyCompactList}\small\item\em Конструктор по умолчанию. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_precious_element_a1b4e0f0bd667815989a93a9a71e85e00}{Precious\+Element}} (int w, double ppg, double imp)
+\begin{DoxyCompactList}\small\item\em Конструктор с параметрами. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_precious_element_a64f102775d2adade270e0b189dec0a03}{Init}} (int w, double ppg, double imp)
+\begin{DoxyCompactList}\small\item\em Инициализация элемента с примесями. \end{DoxyCompactList}\item 
+override void \doxymbox{\hyperlink{class_precious_element_ae3ee68fa71d58adf5c96a320695a28f0}{Display}} ()
+\begin{DoxyCompactList}\small\item\em Переопределённое отображение элемента. \end{DoxyCompactList}\item 
+double \doxymbox{\hyperlink{class_precious_element_a33eb6ab226b6c52d98d77852f4b25a35}{Get\+Impurity\+Cost\+Per100g}} ()
+\begin{DoxyCompactList}\small\item\em Получение стоимости примесей. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_precious_element_a9a07f3b22373aff744c75342d9514cea}{Set\+Impurity\+Cost\+Per100g}} (double imp)
+\begin{DoxyCompactList}\small\item\em Установка стоимости примесей. \end{DoxyCompactList}\item 
+override double \doxymbox{\hyperlink{class_precious_element_aedf170472a24bd2f478b981f056df718}{Get\+Cost}} ()
+\begin{DoxyCompactList}\small\item\em Переопределённый расчёт стоимости с учётом примесей. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{class_element}{Element}}}
+\begin{DoxyCompactItemize}
+\item 
+{\bfseries Element} ()
+\begin{DoxyCompactList}\small\item\em Конструктор по умолчанию. Инициализирует элемент нулевым весом и ценой. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_element_a6ca57cb741dd2ce0486aa4d7cd42c14e}{Element}} (int w, double ppg)
+\begin{DoxyCompactList}\small\item\em Конструктор с параметрами. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_element_af239610b7a0584314e72ba9b0618a2a9}{Init}} (int w, double ppg)
+\begin{DoxyCompactList}\small\item\em Инициализация элемента. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_element_a0d1751301a812860f4323d2c565b984f}{Read}} ()
+\begin{DoxyCompactList}\small\item\em Чтение данных элемента с консоли. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{class_element_a0c4e9840ecaafbaf663c910f991dc4e1}{Get\+Weight}} ()
+\begin{DoxyCompactList}\small\item\em Получение веса элемента. \end{DoxyCompactList}\item 
+double \doxymbox{\hyperlink{class_element_a8e343810fee5eefc29bdb22ebba4aeda}{Get\+Price\+Per\+Gram}} ()
+\begin{DoxyCompactList}\small\item\em Получение цены за грамм. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Attributes inherited from \doxymbox{\hyperlink{class_element}{Element}}}
+\begin{DoxyCompactItemize}
+\item 
+int {\bfseries weight}
+\begin{DoxyCompactList}\small\item\em Вес элемента в граммах \end{DoxyCompactList}\item 
+double {\bfseries price\+Per\+Gram}
+\begin{DoxyCompactList}\small\item\em Цена за один грамм \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Элемент с драгоценными примесями. 
+
+Наследуется от \doxylink{class_element}{Element} и добавляет учёт стоимости примесей на 100 грамм веса элемента.
+
+\begin{DoxySeeAlso}{See also}
+\doxylink{class_element}{Element}
+\end{DoxySeeAlso}
+\begin{DoxyRemark}{Remarks}
+Используется для элементов, содержащих драгоценные металлы или другие ценные компоненты, стоимость которых рассчитывается отдельно от базовой стоимости материала. 
+\end{DoxyRemark}
+
+
+\label{class_precious_element_doc-constructors}
+\Hypertarget{class_precious_element_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_precious_element_a1b4e0f0bd667815989a93a9a71e85e00}\index{PreciousElement@{PreciousElement}!PreciousElement@{PreciousElement}}
+\index{PreciousElement@{PreciousElement}!PreciousElement@{PreciousElement}}
+\doxysubsubsection{\texorpdfstring{PreciousElement()}{PreciousElement()}}
+{\footnotesize\ttfamily \label{class_precious_element_a1b4e0f0bd667815989a93a9a71e85e00} 
+Precious\+Element.\+Precious\+Element (\begin{DoxyParamCaption}\item[{int}]{w}{, }\item[{double}]{ppg}{, }\item[{double}]{imp}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Конструктор с параметрами. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em w} & Вес элемента \\
+\hline
+{\em ppg} & Цена за грамм базового материала \\
+\hline
+{\em imp} & Стоимость примесей на 100 грамм \\
+\hline
+\end{DoxyParams}
+
+
+\label{class_precious_element_doc-func-members}
+\Hypertarget{class_precious_element_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_precious_element_ae3ee68fa71d58adf5c96a320695a28f0}\index{PreciousElement@{PreciousElement}!Display@{Display}}
+\index{Display@{Display}!PreciousElement@{PreciousElement}}
+\doxysubsubsection{\texorpdfstring{Display()}{Display()}}
+{\footnotesize\ttfamily \label{class_precious_element_ae3ee68fa71d58adf5c96a320695a28f0} 
+override void Precious\+Element.\+Display (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Переопределённое отображение элемента. 
+
+\begin{DoxyRemark}{Remarks}
+Выводит информацию базового класса плюс стоимость примесей. 
+\end{DoxyRemark}
+
+
+Reimplemented from \doxymbox{\hyperlink{class_element_acbaaaa2db706759e772eb9d21f678473}{Element}}.
+
+\Hypertarget{class_precious_element_aedf170472a24bd2f478b981f056df718}\index{PreciousElement@{PreciousElement}!GetCost@{GetCost}}
+\index{GetCost@{GetCost}!PreciousElement@{PreciousElement}}
+\doxysubsubsection{\texorpdfstring{GetCost()}{GetCost()}}
+{\footnotesize\ttfamily \label{class_precious_element_aedf170472a24bd2f478b981f056df718} 
+override double Precious\+Element.\+Get\+Cost (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Переопределённый расчёт стоимости с учётом примесей. 
+
+\begin{DoxyReturn}{Returns}
+Полная стоимость элемента
+\end{DoxyReturn}
+\begin{DoxyRemark}{Remarks}
+Формула расчёта:\+    \[  \text{total} = (\text{weight} \times \text{pricePerGram}) + 
+  \left(\frac{\text{weight}}{100} \times \text{impurityCostPer100g}\right)
+\] 
+\end{DoxyRemark}
+
+
+Reimplemented from \doxymbox{\hyperlink{class_element_a0af76e34967d210e615fc72bc33e3a1a}{Element}}.
+
+\Hypertarget{class_precious_element_a33eb6ab226b6c52d98d77852f4b25a35}\index{PreciousElement@{PreciousElement}!GetImpurityCostPer100g@{GetImpurityCostPer100g}}
+\index{GetImpurityCostPer100g@{GetImpurityCostPer100g}!PreciousElement@{PreciousElement}}
+\doxysubsubsection{\texorpdfstring{GetImpurityCostPer100g()}{GetImpurityCostPer100g()}}
+{\footnotesize\ttfamily \label{class_precious_element_a33eb6ab226b6c52d98d77852f4b25a35} 
+double Precious\+Element.\+Get\+Impurity\+Cost\+Per100g (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Получение стоимости примесей. 
+
+\begin{DoxyReturn}{Returns}
+Стоимость примесей на 100 грамм 
+\end{DoxyReturn}
+\Hypertarget{class_precious_element_a64f102775d2adade270e0b189dec0a03}\index{PreciousElement@{PreciousElement}!Init@{Init}}
+\index{Init@{Init}!PreciousElement@{PreciousElement}}
+\doxysubsubsection{\texorpdfstring{Init()}{Init()}}
+{\footnotesize\ttfamily \label{class_precious_element_a64f102775d2adade270e0b189dec0a03} 
+void Precious\+Element.\+Init (\begin{DoxyParamCaption}\item[{int}]{w}{, }\item[{double}]{ppg}{, }\item[{double}]{imp}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Инициализация элемента с примесями. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em w} & Вес \\
+\hline
+{\em ppg} & Цена за грамм \\
+\hline
+{\em imp} & Стоимость примесей на 100г \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_precious_element_a9a07f3b22373aff744c75342d9514cea}\index{PreciousElement@{PreciousElement}!SetImpurityCostPer100g@{SetImpurityCostPer100g}}
+\index{SetImpurityCostPer100g@{SetImpurityCostPer100g}!PreciousElement@{PreciousElement}}
+\doxysubsubsection{\texorpdfstring{SetImpurityCostPer100g()}{SetImpurityCostPer100g()}}
+{\footnotesize\ttfamily \label{class_precious_element_a9a07f3b22373aff744c75342d9514cea} 
+void Precious\+Element.\+Set\+Impurity\+Cost\+Per100g (\begin{DoxyParamCaption}\item[{double}]{imp}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Установка стоимости примесей. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em imp} & Новая стоимость примесей на 100г \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Program.\+cs\end{DoxyCompactItemize}

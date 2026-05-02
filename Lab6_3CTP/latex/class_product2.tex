@@ -1,0 +1,138 @@
+\doxysection{Product2 Class Reference}
+\hypertarget{class_product2}{}\label{class_product2}\index{Product2@{Product2}}
+
+
+Класс изделия, состоящего из нескольких элементов.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{class_product2_ad4bf060ad45deec55750a31f267a6503}{Init}} (string n, \doxymbox{\hyperlink{class_element}{Element}} e1, \doxymbox{\hyperlink{class_precious_element}{Precious\+Element}} e2, int c1, int c2, double ass)
+\begin{DoxyCompactList}\small\item\em Инициализация изделия. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_product2_a2f800cfc01f57de21243baf30af846cf}{Read}} ()
+\begin{DoxyCompactList}\small\item\em Чтение данных изделия с консоли. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_product2_aafc36c7f5d475bfc5bd4df3bd3f05d99}{Display}} ()
+\begin{DoxyCompactList}\small\item\em Отображение полной информации об изделии. \end{DoxyCompactList}\item 
+double \doxymbox{\hyperlink{class_product2_a6f65530df9066d29e1268782318481af}{Total\+Cost}} ()
+\begin{DoxyCompactList}\small\item\em Расчёт полной стоимости изделия. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Класс изделия, состоящего из нескольких элементов. 
+
+\doxylink{class_product2}{Product2} представляет готовое изделие, которое включает:\+
+\begin{DoxyItemize}
+\item Обычные элементы (\doxylink{class_element}{Element})
+\item Элементы с драгоценными примесями (\doxylink{class_precious_element}{Precious\+Element})
+\item Стоимость сборки
+\end{DoxyItemize}
+
+\begin{DoxyRemark}{Remarks}
+Класс позволяет рассчитать общую стоимость изделия как сумму:\+
+\begin{DoxyItemize}
+\item Стоимости всех обычных элементов (с учётом количества)
+\item Стоимости всех элементов с примесями (с учётом количества)
+\item Стоимости сборки
+\end{DoxyItemize}
+\end{DoxyRemark}
+\begin{DoxyParagraph}{Диаграмма классов:\+}
+
+\begin{DoxyImageNoCaption}%
+  \doxymbox{\includegraphics[width=\textwidth,height=\textheight/2,keepaspectratio=true]{dot_inline_dotgraph_932a19a90e4478ce3e62ea0a80223314}}%
+\end{DoxyImageNoCaption}
+ 
+\end{DoxyParagraph}
+
+
+\label{class_product2_doc-func-members}
+\Hypertarget{class_product2_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_product2_aafc36c7f5d475bfc5bd4df3bd3f05d99}\index{Product2@{Product2}!Display@{Display}}
+\index{Display@{Display}!Product2@{Product2}}
+\doxysubsubsection{\texorpdfstring{Display()}{Display()}}
+{\footnotesize\ttfamily \label{class_product2_aafc36c7f5d475bfc5bd4df3bd3f05d99} 
+void Product2.\+Display (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Отображение полной информации об изделии. 
+
+\begin{DoxyRemark}{Remarks}
+Выводит:\+
+\begin{DoxyItemize}
+\item Название изделия
+\item Информацию о каждом элементе с количеством
+\item Стоимость сборки
+\item Итоговую стоимость 
+\end{DoxyItemize}
+\end{DoxyRemark}
+\Hypertarget{class_product2_ad4bf060ad45deec55750a31f267a6503}\index{Product2@{Product2}!Init@{Init}}
+\index{Init@{Init}!Product2@{Product2}}
+\doxysubsubsection{\texorpdfstring{Init()}{Init()}}
+{\footnotesize\ttfamily \label{class_product2_ad4bf060ad45deec55750a31f267a6503} 
+void Product2.\+Init (\begin{DoxyParamCaption}\item[{string}]{n}{, }\item[{\doxymbox{\hyperlink{class_element}{Element}}}]{e1}{, }\item[{\doxymbox{\hyperlink{class_precious_element}{Precious\+Element}}}]{e2}{, }\item[{int}]{c1}{, }\item[{int}]{c2}{, }\item[{double}]{ass}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Инициализация изделия. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & Название изделия \\
+\hline
+{\em e1} & Первый элемент (обычный) \\
+\hline
+{\em e2} & Второй элемент (с примесями) \\
+\hline
+{\em c1} & Количество первых элементов \\
+\hline
+{\em c2} & Количество вторых элементов \\
+\hline
+{\em ass} & Стоимость сборки \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_product2_a2f800cfc01f57de21243baf30af846cf}\index{Product2@{Product2}!Read@{Read}}
+\index{Read@{Read}!Product2@{Product2}}
+\doxysubsubsection{\texorpdfstring{Read()}{Read()}}
+{\footnotesize\ttfamily \label{class_product2_a2f800cfc01f57de21243baf30af846cf} 
+void Product2.\+Read (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Чтение данных изделия с консоли. 
+
+\begin{DoxyRemark}{Remarks}
+Последовательно запрашивает:\+
+\begin{DoxyEnumerate}
+\item Название изделия
+\item Данные первого элемента (обычного)
+\item Данные второго элемента (с примесями)
+\item Количество каждого типа элементов
+\item Стоимость сборки 
+\end{DoxyEnumerate}
+\end{DoxyRemark}
+\Hypertarget{class_product2_a6f65530df9066d29e1268782318481af}\index{Product2@{Product2}!TotalCost@{TotalCost}}
+\index{TotalCost@{TotalCost}!Product2@{Product2}}
+\doxysubsubsection{\texorpdfstring{TotalCost()}{TotalCost()}}
+{\footnotesize\ttfamily \label{class_product2_a6f65530df9066d29e1268782318481af} 
+double Product2.\+Total\+Cost (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Расчёт полной стоимости изделия. 
+
+\begin{DoxyReturn}{Returns}
+Общая стоимость в рублях
+\end{DoxyReturn}
+\begin{DoxyRemark}{Remarks}
+Формула:\+     \[  \text{total} = \text{assemblyCost} + 
+  \text{count1} \times \text{elem1.GetCost()} + 
+  \text{count2} \times \text{elem2.GetCost()}
+\] 
+\end{DoxyRemark}
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Program.\+cs\end{DoxyCompactItemize}

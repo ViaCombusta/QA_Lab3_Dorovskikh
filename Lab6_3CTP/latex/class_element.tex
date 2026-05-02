@@ -1,0 +1,188 @@
+\doxysection{Element Class Reference}
+\hypertarget{class_element}{}\label{class_element}\index{Element@{Element}}
+
+
+Базовый класс элемента изделия.  
+
+
+
+
+Inheritance diagram for Element:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=170pt]{class_element__inherit__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_element_a7535664f60ca940006284b6c598163e1}\label{class_element_a7535664f60ca940006284b6c598163e1} 
+{\bfseries Element} ()
+\begin{DoxyCompactList}\small\item\em Конструктор по умолчанию. Инициализирует элемент нулевым весом и ценой. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_element_a6ca57cb741dd2ce0486aa4d7cd42c14e}{Element}} (int w, double ppg)
+\begin{DoxyCompactList}\small\item\em Конструктор с параметрами. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_element_af239610b7a0584314e72ba9b0618a2a9}{Init}} (int w, double ppg)
+\begin{DoxyCompactList}\small\item\em Инициализация элемента. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_element_a0d1751301a812860f4323d2c565b984f}{Read}} ()
+\begin{DoxyCompactList}\small\item\em Чтение данных элемента с консоли. \end{DoxyCompactList}\item 
+virtual void \doxymbox{\hyperlink{class_element_acbaaaa2db706759e772eb9d21f678473}{Display}} ()
+\begin{DoxyCompactList}\small\item\em Виртуальный метод отображения информации об элементе. \end{DoxyCompactList}\item 
+virtual double \doxymbox{\hyperlink{class_element_a0af76e34967d210e615fc72bc33e3a1a}{Get\+Cost}} ()
+\begin{DoxyCompactList}\small\item\em Вычисление стоимости элемента. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{class_element_a0c4e9840ecaafbaf663c910f991dc4e1}{Get\+Weight}} ()
+\begin{DoxyCompactList}\small\item\em Получение веса элемента. \end{DoxyCompactList}\item 
+double \doxymbox{\hyperlink{class_element_a8e343810fee5eefc29bdb22ebba4aeda}{Get\+Price\+Per\+Gram}} ()
+\begin{DoxyCompactList}\small\item\em Получение цены за грамм. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_element_a81cbff38735e2f45baad60e15a866a22}\label{class_element_a81cbff38735e2f45baad60e15a866a22} 
+int {\bfseries weight}
+\begin{DoxyCompactList}\small\item\em Вес элемента в граммах \end{DoxyCompactList}\item 
+\Hypertarget{class_element_a75081cec208bae325d86d3412097597d}\label{class_element_a75081cec208bae325d86d3412097597d} 
+double {\bfseries price\+Per\+Gram}
+\begin{DoxyCompactList}\small\item\em Цена за один грамм \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Базовый класс элемента изделия. 
+
+Представляет элемент с весом и ценой за грамм. Используется как базовый класс для элементов с дополнительными свойствами (например, \doxylink{class_precious_element}{Precious\+Element}).
+
+
+\begin{DoxyImageNoCaption}%
+  \doxymbox{\includegraphics[width=\textwidth,height=\textheight/2,keepaspectratio=true]{dot_inline_dotgraph_df63238893249987f818dd2f4f9acbb8}}%
+\end{DoxyImageNoCaption}
+
+
+\begin{DoxyRemark}{Remarks}
+Класс предоставляет базовую функциональность для расчёта стоимости элемента и ввода/\+вывода данных. 
+\end{DoxyRemark}
+
+
+\label{class_element_doc-constructors}
+\Hypertarget{class_element_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_element_a6ca57cb741dd2ce0486aa4d7cd42c14e}\index{Element@{Element}!Element@{Element}}
+\index{Element@{Element}!Element@{Element}}
+\doxysubsubsection{\texorpdfstring{Element()}{Element()}}
+{\footnotesize\ttfamily \label{class_element_a6ca57cb741dd2ce0486aa4d7cd42c14e} 
+Element.\+Element (\begin{DoxyParamCaption}\item[{int}]{w}{, }\item[{double}]{ppg}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Конструктор с параметрами. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em w} & Вес элемента (граммы) \\
+\hline
+{\em ppg} & Цена за грамм \\
+\hline
+\end{DoxyParams}
+
+
+\label{class_element_doc-func-members}
+\Hypertarget{class_element_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_element_acbaaaa2db706759e772eb9d21f678473}\index{Element@{Element}!Display@{Display}}
+\index{Display@{Display}!Element@{Element}}
+\doxysubsubsection{\texorpdfstring{Display()}{Display()}}
+{\footnotesize\ttfamily \label{class_element_acbaaaa2db706759e772eb9d21f678473} 
+virtual void Element.\+Display (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Виртуальный метод отображения информации об элементе. 
+
+\begin{DoxyRemark}{Remarks}
+Выводит вес, цену за грамм и общую стоимость элемента. Метод virtual для переопределения в производных классах. 
+\end{DoxyRemark}
+
+
+Reimplemented in \doxymbox{\hyperlink{class_precious_element_ae3ee68fa71d58adf5c96a320695a28f0}{Precious\+Element}}.
+
+\Hypertarget{class_element_a0af76e34967d210e615fc72bc33e3a1a}\index{Element@{Element}!GetCost@{GetCost}}
+\index{GetCost@{GetCost}!Element@{Element}}
+\doxysubsubsection{\texorpdfstring{GetCost()}{GetCost()}}
+{\footnotesize\ttfamily \label{class_element_a0af76e34967d210e615fc72bc33e3a1a} 
+virtual double Element.\+Get\+Cost (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Вычисление стоимости элемента. 
+
+\begin{DoxyReturn}{Returns}
+Общая стоимость (вес × цена за грамм)
+\end{DoxyReturn}
+\begin{DoxyRemark}{Remarks}
+Формула расчёта:\+   \[  \text{cost} = \text{weight} \times \text{pricePerGram}
+\] 
+\end{DoxyRemark}
+
+
+Reimplemented in \doxymbox{\hyperlink{class_precious_element_aedf170472a24bd2f478b981f056df718}{Precious\+Element}}.
+
+\Hypertarget{class_element_a8e343810fee5eefc29bdb22ebba4aeda}\index{Element@{Element}!GetPricePerGram@{GetPricePerGram}}
+\index{GetPricePerGram@{GetPricePerGram}!Element@{Element}}
+\doxysubsubsection{\texorpdfstring{GetPricePerGram()}{GetPricePerGram()}}
+{\footnotesize\ttfamily \label{class_element_a8e343810fee5eefc29bdb22ebba4aeda} 
+double Element.\+Get\+Price\+Per\+Gram (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Получение цены за грамм. 
+
+\begin{DoxyReturn}{Returns}
+Цена за грамм (double) 
+\end{DoxyReturn}
+\Hypertarget{class_element_a0c4e9840ecaafbaf663c910f991dc4e1}\index{Element@{Element}!GetWeight@{GetWeight}}
+\index{GetWeight@{GetWeight}!Element@{Element}}
+\doxysubsubsection{\texorpdfstring{GetWeight()}{GetWeight()}}
+{\footnotesize\ttfamily \label{class_element_a0c4e9840ecaafbaf663c910f991dc4e1} 
+int Element.\+Get\+Weight (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Получение веса элемента. 
+
+\begin{DoxyReturn}{Returns}
+Вес в граммах (int) 
+\end{DoxyReturn}
+\Hypertarget{class_element_af239610b7a0584314e72ba9b0618a2a9}\index{Element@{Element}!Init@{Init}}
+\index{Init@{Init}!Element@{Element}}
+\doxysubsubsection{\texorpdfstring{Init()}{Init()}}
+{\footnotesize\ttfamily \label{class_element_af239610b7a0584314e72ba9b0618a2a9} 
+void Element.\+Init (\begin{DoxyParamCaption}\item[{int}]{w}{, }\item[{double}]{ppg}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Инициализация элемента. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em w} & Вес в граммах \\
+\hline
+{\em ppg} & Цена за грамм \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_element_a0d1751301a812860f4323d2c565b984f}\index{Element@{Element}!Read@{Read}}
+\index{Read@{Read}!Element@{Element}}
+\doxysubsubsection{\texorpdfstring{Read()}{Read()}}
+{\footnotesize\ttfamily \label{class_element_a0d1751301a812860f4323d2c565b984f} 
+void Element.\+Read (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Чтение данных элемента с консоли. 
+
+\begin{DoxyRemark}{Remarks}
+Ожидается ввод двух чисел через пробел:\+ сначала вес (целое), затем цена за грамм (дробное). 
+\end{DoxyRemark}
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Program.\+cs\end{DoxyCompactItemize}

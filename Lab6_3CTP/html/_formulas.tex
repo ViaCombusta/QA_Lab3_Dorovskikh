@@ -1,0 +1,55 @@
+\documentclass{article}
+\usepackage{iftex}
+\usepackage{ifthen}
+\usepackage{epsfig}
+\usepackage[utf8]{inputenc}
+\usepackage{xcolor}
+\ifPDFTeX
+\usepackage{newunicodechar}
+  \makeatletter
+    \def\doxynewunicodechar#1#2{%
+    \@tempswafalse
+    \edef\nuc@tempa{\detokenize{#1}}%
+    \if\relax\nuc@tempa\relax
+      \nuc@emptyargerr
+    \else
+      \edef\@tempb{\expandafter\@car\nuc@tempa\@nil}%
+      \nuc@check
+      \if@tempswa
+        \@namedef{u8:\nuc@tempa}{#2}%
+      \fi
+    \fi
+  }
+  \makeatother
+  \doxynewunicodechar{⁻}{${}^{-}$}% Superscript minus
+  \doxynewunicodechar{²}{${}^{2}$}% Superscript two
+  \doxynewunicodechar{³}{${}^{3}$}% Superscript three
+
+\fi
+\pagestyle{empty}
+\begin{document}
+\[  frac(x) = x - \lfloor |x| \rfloor \cdot \text{sign}(x)
+\]
+\pagebreak
+
+\[  \frac{a_{num}}{a_{den}} + \frac{b_{num}}{b_{den}} = 
+  \frac{a_{num} \cdot b_{den} + b_{num} \cdot a_{den}}{a_{den} \cdot b_{den}}
+\]
+\pagebreak
+
+\[  \text{cost} = \text{weight} \times \text{pricePerGram}
+\]
+\pagebreak
+
+\[  \text{total} = (\text{weight} \times \text{pricePerGram}) + 
+  \left(\frac{\text{weight}}{100} \times \text{impurityCostPer100g}\right)
+\]
+\pagebreak
+
+\[  \text{total} = \text{assemblyCost} + 
+  \text{count1} \times \text{elem1.GetCost()} + 
+  \text{count2} \times \text{elem2.GetCost()}
+\]
+\pagebreak
+
+\end{document}

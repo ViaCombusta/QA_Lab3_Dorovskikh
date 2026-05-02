@@ -1,0 +1,5 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$class_fraction.html" title="Базовый класс для работы с обыкновенными дробями." alt="" coords="5,5,74,32"/>
+<area shape="rect" id="Node000001" href="$class_signed_fraction.html" title="Класс дроби со знаком." alt="" coords="122,5,230,32"/>
+<area shape="poly" id="edge2_Node000000_Node000001" title=" " alt="" coords="89,16,124,18,119,19,89,21"/>
+</map>
